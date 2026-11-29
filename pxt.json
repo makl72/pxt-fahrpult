@@ -1,12 +1,12 @@
 {
   "name": "pxt-fahrpult",
-  "version": "1.1.0",
-  "description": "BOT / CTRL: micro:bit-Fahrpult mit verborgener WLAN-Kommunikation und eigener Blockprogrammierung.",
+  "version": "2.0.0",
+  "description": "Fahrpult für Cytron ESP8266 und Waveshare Motortreiber.",
   "license": "MIT",
   "dependencies": {
     "core": "*",
-    "motor": "github:DFRobot/pxt-motor",
-    "ESP8266_IoT": "github:elecfreaks/pxt-esp8266iot"
+    "pxt-Motor": "github:waveshare/pxt-Motor",
+    "pxt-esp8266": "github:CytronTechnologies/pxt-esp8266"
   },
   "files": [
     "fahrpult.ts"
@@ -14,5 +14,6 @@
   "supportedTargets": [
     "microbit"
   ],
-  "preferredEditor": "tsprj"
+  "preferredEditor": "tsprj",
+  "public": true
 }
