@@ -1,12 +1,10 @@
 {
   "name": "pxt-fahrpult",
-  "version": "2.0.0",
-  "description": "Offline micro:bit Fahrpult mit Cytron ESP8266 und Waveshare Motortreiber.",
+  "version": "2.0.1",
+  "description": "Offline micro:bit Fahrpult für Cytron ESP8266 und Waveshare Motortreiber.",
   "license": "MIT",
   "dependencies": {
-    "core": "*",
-    "pxt-Motor": "github:waveshare/pxt-Motor",
-    "pxt-esp8266": "github:CytronTechnologies/pxt-esp8266"
+    "core": "*"
   },
   "files": [
     "fahrpult.ts"
@@ -16,4 +14,3 @@
   ],
   "preferredEditor": "tsprj"
 }
-
